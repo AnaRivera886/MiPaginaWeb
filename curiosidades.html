@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curiosidades</title>
+    
+</head>
+<body style="text-align: center;">
+    <h1>Listas de Curiosidades y Datos sobre el "FESTIVAL VALLENATO"</h1>
+    <br>    
+    <h2>CURIOSIDADES 🤔</h2>
+    <p>
+            👑 El primer Rey Vallenato fue Alejo Durán (1968), considerado uno de los grandes juglares.
+<br>
+            🌎 Ha ganado tanto prestigio que recibe visitantes de toda Colombia y del exterior, siendo declarado Patrimonio Cultural de la Nación.
+<br>
+            🎤 Han participado cantantes y compositores de renombre como Diomedes Díaz, Jorge Oñate, Silvio Brito y Poncho Zuleta.
+<br>
+            🎶 En el festival no solo hay concursos de acordeón, también de canción vallenata inédita, piqueria (duelo de versos improvisados) y concurso de piloneras, un baile típico.
+<br>
+            📖 La leyenda que inspira el festival es la de la Virgen del Rosario de Valledupar, vinculada a una batalla de indígenas en la región.
+<br>
+            🌍 En 2015, la UNESCO declaró el vallenato tradicional como Patrimonio Cultural Inmaterial de la Humanidad en necesidad de salvaguarda.
+<br>
+            🥁 No todo es acordeón: también son protagonistas la caja vallenata y la guacharaca, instrumentos básicos del género.
+<br>
+            🎺 Además de vallenato, han llegado invitados internacionales de géneros como salsa, ranchera y pop, lo que ha dado mayor proyección al festival.
+    </p>
+    <div class="carousel">
+    <div class="carousel-container">
+        <div class="slide"><img src="img/Alejo-Durán-primer-Rey-Vallenato-en-el-año-1968-scaled.jpg" alt="Imagen 1"></div>
+        <div class="slide"><img src="img/2.JPG" alt="Imagen 2"></div>
+        <div class="slide"><img src="img/3.jpg" alt="Imagen 3"></div>
+        <div class="slide"><img src="img/4.jpg" alt="Imagen 3"></div>
+        <div class="slide"><img src="img/5.jpg" alt="Imagen 3"></div>
+        <div class="slide"><img src="img/6.jpg" alt="Imagen 3"></div>
+        <div class="slide"><img src="img/7.jpg" alt="Imagen 3"></div>
+        <div class="slide"><img src="img/8.webp" alt="Imagen 3"></div>
+    </div>
+
+    <!-- Botones -->
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+</div>
+
+<style>
+    .carousel {
+        position: relative;
+        width: 800px;      /* Ancho fijo (puedes cambiarlo) */
+        height: 400px;     /* Alto fijo del carrusel */
+        margin: auto;
+        overflow: hidden;
+        border-radius: 15px;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .carousel-container {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+    }
+
+    .slide {
+        min-width: 100%;
+        height: 100%;
+    }
+
+    .slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;   /* Se ajusta al carrusel */
+        border-radius: 15px;
+    }
+
+    /* Botones */
+    .prev, .next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(0,0,0,0.5);
+        border: none;
+        color: white;
+        font-size: 30px;
+        padding: 10px;
+        cursor: pointer;
+        border-radius: 50%;
+    }
+
+    .prev { left: 10px; }
+    .next { right: 10px; }
+
+    .prev:hover, .next:hover {
+        background: rgba(0,0,0,0.8);
+    }
+</style>
+
+<script>
+    const carousel = document.querySelector(".carousel-container");
+    const slides = document.querySelectorAll(".slide");
+    const prevBtn = document.querySelector(".prev");
+    const nextBtn = document.querySelector(".next");
+
+    let index = 0;
+
+    function showSlide(i) {
+        index = (i + slides.length) % slides.length;
+        carousel.style.transform = `translateX(${-index * 100}%)`;
+    }
+
+    prevBtn.addEventListener("click", () => showSlide(index - 1));
+    nextBtn.addEventListener("click", () => showSlide(index + 1));
+
+    // Cambio automático cada 4s
+    setInterval(() => showSlide(index + 1), 4000);
+</script>
+
+    <h2>📌DATOS PRINCIPALES</h2>
+    <p>
+
+    🎶 Origen: El Festival de la Leyenda Vallenata se celebró por primera vez en 1968 en Valledupar, fundado por Consuelo Araújo Noguera ("La Cacica"), Rafael Escalona y Alfonso López Michelsen.
+    <br>
+
+    🏆 Competencia: Su eje central es la coronación del Rey Vallenato, donde acordeoneros compiten en categorías infantil, juvenil, aficionado y profesional.
+    <br>
+
+    🎼 Cuatro aires: Los concursantes deben interpretar los cuatro aires tradicionales del vallenato: paseo, merengue, son y puya.
+    <br>
+
+    📍 Lugar: Se realiza cada año en abril en Valledupar, Cesar.
+    <br>
+
+    👑 Rey de Reyes: Cada diez años se celebra esta versión especial, donde solo pueden participar quienes ya han sido Reyes Vallenatos.
+    </p>
+
+    <hr>
+    
+    
+        
+<div class="carrusel">
+    <div class="carrusel-track">
+        <div class="slide"><img src="img/9.jpg" alt="Imagen 1"></div>
+        <div class="slide"><img src="img/10.jpg" alt="Imagen 2"></div>
+        <div class="slide"><img src="img/11.jpg" alt="Imagen 3"></div>
+        <div class="slide"><img src="img/12.jpg" alt="Imagen 4"></div>
+        <div class="slide"><img src="img/13.png" alt="Imagen 5"></div>
+    </div>
+</div>
+
+<style>
+    .carrusel {
+        width: 90%;
+        max-width: 800px;
+        height: 400px;
+        margin: auto;
+        overflow: hidden;
+        border-radius: 12px;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        position: relative;
+    }
+
+    .carrusel-track {
+        display: flex;
+        width: 100%; /* ✅ 5 imágenes */
+        height: 100%;
+        animation: mover 20s infinite; /* un poco más lento */
+    }
+
+    .slide {
+        flex: 1 0 100%;
+        height: 100%;
+    }
+
+    .slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* ✅ Se ajusta sin deformarse */
+    }
+
+    @keyframes mover {
+        0%   { transform: translateX(0%); }
+        16%  { transform: translateX(0%); }
+        20%  { transform: translateX(-100%); }
+        36%  { transform: translateX(-100%); }
+        40%  { transform: translateX(-200%); }
+        56%  { transform: translateX(-200%); }
+        60%  { transform: translateX(-300%); }
+        76%  { transform: translateX(-300%); }
+        80%  { transform: translateX(-400%); }
+        96%  { transform: translateX(-400%); }
+        100% { transform: translateX(0%); }
+    }
+</style>
+
+
+
+
+</body>
+</html>
